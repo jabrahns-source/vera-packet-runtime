@@ -11,6 +11,9 @@ venv/
 *.smt2
 build/
 dist/
+target/
+__pycache__/
+*.py[cod]
 
 # OS files
 .DS_Store

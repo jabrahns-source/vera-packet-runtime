@@ -1,0 +1,13 @@
+{
+  "entity": "Example Manufacturing Corp",
+  "reporting_year": 2025,
+  "scope1_tco2e": "66.42",
+  "scope2_tco2e": "1.38",
+  "source_records": [
+    {
+      "activity": "boiler fuel",
+      "amount": "10.0",
+      "unit": "MWh"
+    }
+  ]
+}
