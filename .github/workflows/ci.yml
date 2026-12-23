@@ -14,7 +14,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install pytest
+      - run: pip install -r requirements.txt pytest
       - run: python -m py_compile vera_packet_v0_3.py payment/checkout.py
       - run: python -m pytest tests/ -q
       - name: Hygiene
